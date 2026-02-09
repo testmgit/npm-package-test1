@@ -1,0 +1,11 @@
+{
+  "name": "@testmgit/npm-package-test1",
+  "version": "1.0.0",
+  "description": "test npm package1",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/testmgit/npm-package-test1.git"
+  },
+  "license": "MIT"
+}
